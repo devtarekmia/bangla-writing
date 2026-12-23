@@ -57,6 +57,10 @@
 | active / inactive | চালু / বন্ধ | সক্রিয় / নিষ্ক্রিয় |
 | ready / not ready | রেডি / রেডি নয় | প্রস্তুত, প্রস্তুত নয় |
 | done, complete (status of a piece of work) | কমপ্লিট | সম্পন্ন |
+| partly done / not started | কিছুটা হয়েছে / শুরু হয়নি | আংশিক, আংশিক সম্পন্ন / শুরু করা হয়নি |
+| mark done / take the mark back | কমপ্লিট মার্ক করুন / মার্ক তুলে নিন | সম্পন্ন চিহ্নিত করুন / চিহ্ন তুলে নিন |
+| draft | খসড়া | |
+| anything else (last part of a list) | আর কিছু থাকলে | আর যা কিছু বাকি: বাকি is money owed |
 | waiting (in a queue) | অপেক্ষায় আছে | অপেক্ষমাণ |
 | deactivate / reactivate (a user, a setting) | বন্ধ করুন / আবার চালু করুন | নিষ্ক্রিয় করুন |
 | type | ধরন (ডকুমেন্টের ধরন) | টাইপ |

@@ -52,6 +52,8 @@ Also said as they are: ছাড়, রেট (for an exchange rate too), খ�
 | stop using a cash drawer | কাউন্টার বন্ধ করুন | বাদ দিন |
 | balance | ব্যালেন্স | জের, স্থিতি |
 | opening / closing balance | ওপেনিং ব্যালেন্স / ক্লোজিং ব্যালেন্স | শুরুর ব্যালেন্স, শুরুর জের, শেষ জের, প্রারম্ভিক জের, সমাপনী জের |
+| running balance | চলতি ব্যালেন্স | ক্রমিক জের, চলতি জের |
+| overdrawn, overdraft | ওভারড্রাফট | |
 | counted (cash counted by hand) | গুনে পাওয়া (গুনে পাওয়া ক্লোজিং ব্যালেন্স) | গণনাকৃত, গণনায় প্রাপ্ত |
 | last close (of a cash drawer) | আগের ক্লোজিং | আগের বন্ধের সময় |
 | cash over and short | ক্যাশ কম-বেশি | নগদ ঘাটতি ও উদ্বৃত্ত |

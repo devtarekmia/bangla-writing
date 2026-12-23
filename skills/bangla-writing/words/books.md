@@ -8,12 +8,14 @@
 | ledger | লেজার | খতিয়ান |
 | chart of accounts | অ্যাকাউন্টের লিস্ট | হিসাব তালিকা |
 | trial balance | রেওয়ামিল (ট্রায়াল ব্যালেন্স) as a title, রেওয়ামিল in text | |
+| heading account (only groups others) | হেডিং অ্যাকাউন্ট | শিরোনাম হিসাব, শিরোনাম অ্যাকাউন্ট |
 | post / posted | পোস্ট করুন / পোস্ট হয়েছে | হিসাবে তোলা |
 | postings (the entries themselves) | পোস্ট হওয়া এন্ট্রি | পোস্টিং |
 | reversal | রিভার্স এন্ট্রি | বিপরীত এন্ট্রি, উল্টো এন্ট্রি |
 | adjustment | অ্যাডজাস্টমেন্ট | সমন্বয়, অন্যান্য হিসাব |
 | opening entry (old figures entered at the start) | ওপেনিং এন্ট্রি | ওপেনিং alone, শুরুর হিসাব |
 | go-live date (of the software) | সফটওয়্যার চালুর তারিখ | গো-লাইভ, চালুর তারিখ alone |
+| paid before go-live | সফটওয়্যার চালুর আগের পেমেন্ট; on a button, আগের পেমেন্ট | চালুর আগে পরিশোধিত |
 | going live (getting the software ready) | সফটওয়্যার চালুর প্রস্তুতি | চালুর প্রস্তুতি alone |
 | invoice (you send it) | ইনভয়েস | চালান, বিল; a bill you receive is বিল, and a bank or delivery challan is চালান |
 | statement, statement of account | স্টেটমেন্ট | বিবরণী, হিসাব বিবরণী |
@@ -25,4 +27,4 @@
 | profit / loss | প্রফিট / লস | লাভ / ক্ষতি, লোকসান |
 | gross profit / gross loss | গ্রস প্রফিট / গ্রস লস | মোট লাভ, গ্রস লাভ |
 
-Also said as they are: জার্নাল এন্ট্রি, ডেবিট, ক্রেডিট, লেনদেন, অর্থবছর, আনুমানিক ("estimated").
+Also said as they are: জার্নাল এন্ট্রি, যন্ত্রপাতি ("equipment"), ডেবিট, ক্রেডিট, লেনদেন, অর্থবছর, আনুমানিক ("estimated").
