@@ -4,6 +4,10 @@
 | --- | --- | --- |
 | document, documents | ডকুমেন্ট, for one or many | কাগজপত্র, কাগজ, নথি |
 | required documents | দরকারি ডকুমেন্ট | প্রয়োজনীয় কাগজপত্র |
+| expired (badge) | মেয়াদ শেষ | মেয়াদ উত্তীর্ণ |
+| expires soon (badge) | মেয়াদ প্রায় শেষ | শিগগির মেয়াদ শেষ হবে |
+| expires on (a date) | মেয়াদ … পর্যন্ত (মেয়াদ ১২-১১-২০২৭ পর্যন্ত) | মেয়াদ শেষ …, which reads as already expired |
+| can be shared | শেয়ার করা যায় | শেয়ারযোগ্য |
 | PDF, QR code, ZIP, NID, B2B | English letters: PDF ডাউনলোড করুন, QR কোড, NID নম্বর | পিডিএফ, কিউআর, এনআইডি, বিটুবি |
 | letterhead | প্যাড | লেটারহেড |
 | portrait / landscape | লম্বালম্বি / আড়াআড়ি | খাড়া, পোর্ট্রেট, ল্যান্ডস্কেপ |

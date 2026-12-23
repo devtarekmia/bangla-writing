@@ -50,6 +50,8 @@
 | description (column) | বিবরণ | বর্ণনা |
 | status | স্ট্যাটাস | অবস্থা |
 | active / inactive | চালু / বন্ধ | সক্রিয় / নিষ্ক্রিয় |
+| ready / not ready | রেডি / রেডি নয় | প্রস্তুত, প্রস্তুত নয় |
+| waiting (in a queue) | অপেক্ষায় আছে | অপেক্ষমাণ |
 | deactivate / reactivate (a user, a setting) | বন্ধ করুন / আবার চালু করুন | নিষ্ক্রিয় করুন |
 | type | ধরন (ডকুমেন্টের ধরন) | টাইপ |
 | history | হিস্ট্রি | ইতিহাস |

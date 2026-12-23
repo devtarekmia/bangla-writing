@@ -9,6 +9,7 @@
 | travelling itself | a plain verb: যাচ্ছেন, যাবেন, আর যাচ্ছেন না | সফর করা |
 | some of the people on a trip | name them: এই পরিবার, এই বুকিং নম্বরের সিট | দল, ছোট গ্রুপ |
 | pilgrim, passenger | যাত্রী | হাজি, হাজী, হজযাত্রী |
+| register a pilgrim; a pilgrim's record | এন্ট্রি (যাত্রী এন্ট্রি, এন্ট্রি আগেই আছে) | নিবন্ধন, which is the government's Hajj registration |
 | manifest | যাত্রী লিস্ট | ম্যানিফেস্ট, যাত্রী তালিকা |
 | passenger type | যাত্রীর ধরন | প্যাক্স টাইপ |
 | adult / child / infant (passenger types) | অ্যাডাল্ট / চাইল্ড / ইনফ্যান্ট | প্রাপ্তবয়স্ক, বড়, শিশু, কোলের শিশু |
@@ -30,6 +31,8 @@
 | extra (sold on top of a package) | অতিরিক্ত সার্ভিস | এক্সট্রা, বাড়তি সার্ভিস |
 | air ticket | এয়ার টিকিট | বিমান টিকিট |
 | renewed passport / previous passport | নতুন পাসপোর্ট / আগের পাসপোর্ট | নবায়নকৃত, নবায়ন করা, পুরোনো, পূর্ববর্তী |
+| passport data page | ছবির পেজ | তথ্য-পাতা |
+| machine-readable lines (MRZ) | মেশিন-রিডেবল লাইন | নিচের দুই লাইন, মেশিন-রিডেবল জোন |
 
 ## Rooms and meals
 
