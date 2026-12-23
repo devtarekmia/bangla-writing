@@ -11,6 +11,7 @@
 | paid (a figure) | পরিশোধ, in the row মোট, পরিশোধ, বাকি | পরিশোধিত, পেমেন্ট, জমা |
 | paid ahead, advance | অগ্রিম জমা | আগাম জমা, অ্যাডভান্স |
 | credit limit | ক্রেডিট লিমিট | বাকির সীমা |
+| over the credit limit / approve going over it | ক্রেডিট লিমিট পার হচ্ছে / ক্রেডিট লিমিট পার হওয়া অ্যাপ্রুভ করুন | সীমা ছাড়িয়ে যাওয়া, সীমার অতিরিক্ত |
 
 ## Payments and prices
 
@@ -51,4 +52,7 @@ Also said as they are: ছাড়, রেট (for an exchange rate too), খ�
 | stop using a cash drawer | কাউন্টার বন্ধ করুন | বাদ দিন |
 | balance | ব্যালেন্স | জের, স্থিতি |
 | opening / closing balance | ওপেনিং ব্যালেন্স / ক্লোজিং ব্যালেন্স | শুরুর ব্যালেন্স, শুরুর জের, শেষ জের, প্রারম্ভিক জের, সমাপনী জের |
+| counted (cash counted by hand) | গুনে পাওয়া (গুনে পাওয়া ক্লোজিং ব্যালেন্স) | গণনাকৃত, গণনায় প্রাপ্ত |
+| last close (of a cash drawer) | আগের ক্লোজিং | আগের বন্ধের সময় |
+| cash over and short | ক্যাশ কম-বেশি | নগদ ঘাটতি ও উদ্বৃত্ত |
 | balance forward / current balance | আগের ব্যালেন্স / বর্তমান ব্যালেন্স | পূর্বের জের |

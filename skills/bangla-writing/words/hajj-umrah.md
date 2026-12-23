@@ -7,6 +7,7 @@
 | Hajj / Umrah | হজ / উমরাহ | হজ্জ, হজ্ব, ওমরাহ, ওমরা |
 | trip (the group journey an agency sells) | গ্রুপ | সফর, ট্রিপ, কাফেলা |
 | travelling itself | a plain verb: যাচ্ছেন, যাবেন, আর যাচ্ছেন না | সফর করা |
+| not on a trip | গ্রুপের বাইরে; as a row or a heading, কোনো গ্রুপের নয় | সফরের বাইরে, গ্রুপবিহীন |
 | some of the people on a trip | name them: এই পরিবার, এই বুকিং নম্বরের সিট | দল, ছোট গ্রুপ |
 | pilgrim, passenger | যাত্রী | হাজি, হাজী, হজযাত্রী |
 | register a pilgrim; a pilgrim's record | এন্ট্রি (যাত্রী এন্ট্রি, এন্ট্রি আগেই আছে) | নিবন্ধন, which is the government's Hajj registration |

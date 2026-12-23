@@ -23,6 +23,7 @@
 | payment receipt (printed title) | মানি রিসিট | পেমেন্ট রসিদ, টাকা প্রাপ্তির রসিদ |
 | receipt (in a sentence) | রসিদ | রিসিট |
 | received with thanks from | যাঁর কাছ থেকে নেওয়া হলো | ধন্যবাদের সঙ্গে গ্রহণ করা হলো |
+| a sum of (the amount line) | মোট | টাকার পরিমাণ |
 | received by / paid by | গ্রহণকারী / প্রদানকারী (প্রদানকারীর স্বাক্ষর) | পরিশোধকারী |
 
 Labels for amounts, quantity, balance and payment method are in [money.md](money.md); invoice and statement titles are in
