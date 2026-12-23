@@ -1,0 +1,24 @@
+# Words for documents and print
+
+| English | Write | Not |
+| --- | --- | --- |
+| document, documents | ডকুমেন্ট, for one or many | কাগজপত্র, কাগজ, নথি |
+| PDF, QR code, ZIP, NID, B2B | English letters: PDF ডাউনলোড করুন, QR কোড, NID নম্বর | পিডিএফ, কিউআর, এনআইডি, বিটুবি |
+| letterhead | প্যাড | লেটারহেড |
+| portrait / landscape | লম্বালম্বি / আড়াআড়ি | খাড়া, পোর্ট্রেট, ল্যান্ডস্কেপ |
+| signature | স্বাক্ষর | সই |
+| note, memo | নোট | মন্তব্য |
+| No. (label, print) | নং (রসিদ নং) | নাম্বার |
+| number (in a sentence, in a name) | নম্বর (বুকিং নম্বর, ফোন নম্বর) | নাম্বার |
+
+## The receipt
+
+| English | Write | Not |
+| --- | --- | --- |
+| payment receipt (printed title) | মানি রিসিট | পেমেন্ট রসিদ, টাকা প্রাপ্তির রসিদ |
+| receipt (in a sentence) | রসিদ | রিসিট |
+| received with thanks from | যাঁর কাছ থেকে নেওয়া হলো | ধন্যবাদের সঙ্গে গ্রহণ করা হলো |
+| received by / paid by | গ্রহণকারী / প্রদানকারী (প্রদানকারীর স্বাক্ষর) | পরিশোধকারী |
+
+Labels for amounts, quantity, balance and payment method are in [money.md](money.md); invoice and statement titles are in
+[books.md](books.md).

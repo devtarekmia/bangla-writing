@@ -1,0 +1,47 @@
+# Words for money
+
+## Who owes whom
+
+| English | Write | Not |
+| --- | --- | --- |
+| still owed by a client | বাকি (এখনও ৫,০০০ টাকা বাকি, বাকির লিস্ট) | বকেয়া, পাওনা |
+| you owe (a vendor) | আপনার দেনা | ভেন্ডরের পাওনা, বাকি |
+| paid (a figure) | পরিশোধ, in the row মোট, পরিশোধ, বাকি | পরিশোধিত, পেমেন্ট, জমা |
+| paid ahead, advance | অগ্রিম জমা | আগাম জমা, অ্যাডভান্স |
+| credit limit | ক্রেডিট লিমিট | বাকির সীমা |
+
+## Payments and prices
+
+| English | Write | Not |
+| --- | --- | --- |
+| payment | পেমেন্ট (পেমেন্ট নিন) | পরিশোধ as the noun, অর্থপ্রদান |
+| payment method | পেমেন্টের মাধ্যম | পেমেন্ট মেথড, পেমেন্টের ধরন, পরিশোধের মাধ্যম |
+| refund to a client | টাকা ফেরত (টাকা ফেরত দিন) | রিফান্ড, ফেরত alone |
+| amount (label, column) | টাকা | অঙ্ক, পরিমাণ, টাকার পরিমাণ |
+| amount in another currency (label) | মোট (SAR); a grand total beside it is সর্বমোট (SAR) | পরিমাণ (SAR) |
+| amount (in a sentence) | টাকাটা, এই টাকা; for foreign money name it: এই রিয়াল | অঙ্ক, পরিমাণ |
+| currency | name the money: রিয়াল বা ডলার, রিয়ালে বিল | কারেন্সি, মুদ্রা |
+| quantity | সংখ্যা | পরিমাণ |
+| price | মূল্য | দাম |
+| unit price | দর | একক মূল্য, একক দাম, প্রতিটির দাম |
+| charge | চার্জ | দাবি, ধার্য |
+| subtotal | সাবটোটাল | উপমোট |
+| sale / sell / sold | সেল (নতুন সেল) / সেল করুন / সেল হয়েছে | বিক্রি, বিক্রয় |
+| bounced cheque | বাউন্স (চেক বাউন্স করেছে) | ডিজঅনার |
+| exchange difference | রেটের পার্থক্য | বিনিময় পার্থক্য |
+| difference (the word alone) | পার্থক্য | ফারাক, তফাত |
+
+Also said as they are: ছাড়, রেট (for an exchange rate too), খরচ, বেতন, কমিশন, চেক, ট্রান্সফার, কিস্তি, রাউন্ডিং, বিল, জমা, মোট.
+
+## Cash and balances
+
+| English | Write | Not |
+| --- | --- | --- |
+| cash | ক্যাশ | নগদ, which is also the name of a mobile wallet |
+| cash drawer | ক্যাশ কাউন্টার, then কাউন্টার | ক্যাশ ড্রয়ার, ক্যাশ বাক্স |
+| cash in / cash out | ক্যাশ ইন / ক্যাশ আউট | আসা / যাওয়া, জমা / খরচ |
+| open / close a cash session | সেশন ওপেন করুন / সেশন ক্লোজ করুন | চালু / বন্ধ, which mean active / inactive |
+| stop using a cash drawer | কাউন্টার বন্ধ করুন | বাদ দিন |
+| balance | ব্যালেন্স | জের, স্থিতি |
+| opening / closing balance | ওপেনিং ব্যালেন্স / ক্লোজিং ব্যালেন্স | শুরুর ব্যালেন্স, শুরুর জের, শেষ জের, প্রারম্ভিক জের, সমাপনী জের |
+| balance forward / current balance | আগের ব্যালেন্স / বর্তমান ব্যালেন্স | পূর্বের জের |

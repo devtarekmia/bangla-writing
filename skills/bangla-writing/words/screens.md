@@ -1,0 +1,59 @@
+# Words for screens
+
+## Actions
+
+| English | Write | Not |
+| --- | --- | --- |
+| save, saving, saved | সেভ করুন, সেভ হচ্ছে…, সেভ হয়েছে। | সংরক্ষণ |
+| add | যোগ করুন, যোগ হয়েছে। | যুক্ত করুন, অ্যাড করুন |
+| edit (a whole record) | এডিট করুন | সম্পাদনা |
+| change (one thing) | বদলান (রং বদলান, রোল বদলান) | পরিবর্তন করুন, এডিট |
+| delete (gone for good) | ডিলিট করুন | মুছুন, মুছে ফেলুন |
+| remove from a list, leave out | বাদ দিন | সরান, সরিয়ে দিন |
+| move to another place | ট্রান্সফার করুন | সরান, স্থানান্তর |
+| undo; restore something archived | ফিরিয়ে আনুন | আনডু, পুনরুদ্ধার, আবার চালু করুন |
+| choose, select | সিলেক্ট করুন | বেছে নিন, বাছুন, নির্বাচন করুন |
+| search | সার্চ করুন, সার্চ হচ্ছে… | খুঁজুন, অনুসন্ধান |
+| print | প্রিন্ট করুন, প্রিন্ট হয়েছে। | ছাপুন, ছাপা, মুদ্রণ |
+| preview | প্রিভিউ | নমুনা, প্রাকদর্শন |
+| mark as, flag | মার্ক করুন (জমা হয়েছে মার্ক করুন) | চিহ্নিত করুন |
+| press a button | “সেভ করুন” বাটনে ক্লিক করুন | বোতাম, চাপুন |
+| Cancel (closes a form, changes nothing) | ক্যানসেল | বাতিল |
+| Cancel (in a question about cancelling or deleting) | থাক | ক্যানসেল, বাতিল |
+| cancel or void a real thing | বাতিল করুন | ক্যানসেল |
+| Close (a plain button) | বন্ধ করুন | ক্লোজ করুন |
+| Done (after finishing) | ঠিক আছে | সম্পন্ন, হয়েছে |
+| Back / Next (steps) | আগের ধাপ / পরের ধাপ | পেছনে, পূর্ববর্তী, পরবর্তী |
+| confirm (a choice, a password) | নিশ্চিত করুন | কনফার্ম |
+
+## Asking and approving
+
+| English | Write | Not |
+| --- | --- | --- |
+| request | রিকোয়েস্ট (রিকোয়েস্ট পাঠান) | অনুরোধ, রিকুয়েস্ট; আবেদন is a formal application, such as for a visa |
+| approve / reject | অ্যাপ্রুভ করুন / রিজেক্ট করুন | অনুমোদন, প্রত্যাখ্যান, নাকচ |
+| waiting for approval / approved | অ্যাপ্রুভ বাকি / অ্যাপ্রুভ হয়েছে | অপেক্ষমাণ, অনুমোদনের অপেক্ষায় |
+| acknowledge / acknowledged by | দেখেছি / দেখেছেন :name | মেনে নিন, স্বীকার করুন |
+
+## Things on the screen
+
+| English | Write | Not |
+| --- | --- | --- |
+| page | পেজ | পাতা, স্ক্রিন (পৃষ্ঠা is only a paper page number) |
+| list | লিস্ট (রুম লিস্ট) | তালিকা |
+| heading | হেডিং | শিরোনাম |
+| actions (row menu) | অ্যাকশন | কাজ, কার্যক্রম |
+| details | বিস্তারিত (বিস্তারিত দেখুন) | তথ্য |
+| description (column) | বিবরণ | বর্ণনা |
+| status | স্ট্যাটাস | অবস্থা |
+| active / inactive | চালু / বন্ধ | সক্রিয় / নিষ্ক্রিয় |
+| deactivate / reactivate (a user, a setting) | বন্ধ করুন / আবার চালু করুন | নিষ্ক্রিয় করুন |
+| type | ধরন (ডকুমেন্টের ধরন) | টাইপ |
+| history | হিস্ট্রি | ইতিহাস |
+| help | হেল্প (হেল্প আর্টিকেল) | সহায়িকা, সাহায্য |
+| warning | সতর্কতা | ওয়ার্নিং |
+| required (field) | দিতেই হবে | আবশ্যক, আবশ্যিক, বাধ্যতামূলক |
+| optional (field) | না দিলেও চলবে | ঐচ্ছিক |
+| default | ডিফল্ট | নির্ধারিত |
+
+Also said as they are: সেটিংস, তারিখ, কারণ, ছবি, মেয়াদ, আর্কাইভ.
