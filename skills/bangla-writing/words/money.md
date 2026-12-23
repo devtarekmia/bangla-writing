@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | payment | পেমেন্ট (পেমেন্ট নিন) | পরিশোধ as the noun, অর্থপ্রদান |
 | payment method | পেমেন্টের মাধ্যম | পেমেন্ট মেথড, পেমেন্টের ধরন, পরিশোধের মাধ্যম |
+| collections (the work of taking in money) | আদায় | সংগ্রহ, কালেকশন |
 | refund to a client | টাকা ফেরত (টাকা ফেরত দিন) | রিফান্ড, ফেরত alone |
 | amount (label, column) | টাকা | অঙ্ক, পরিমাণ, টাকার পরিমাণ |
 | amount in another currency (label) | মোট (SAR); a grand total beside it is সর্বমোট (SAR) | পরিমাণ (SAR) |

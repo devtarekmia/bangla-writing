@@ -24,6 +24,7 @@ Also said as they are: ক্লায়েন্ট, ভেন্ডর, র�
 | permission (label) | পারমিশন | |
 | permission (in a sentence) | অনুমতি (এই কাজের অনুমতি নেই।) | |
 | invite, invitation | ইনভাইট (ইনভাইট লিংক) | ইনভাইটেশন, আমন্ত্রণ |
+| accept an invitation | ইনভাইট নেওয়া (ইনভাইট নিয়েছেন) | ইনভাইট গ্রহণ |
 | two-factor authentication | টু-স্টেপ ভেরিফিকেশন | দ্বি-স্তর যাচাইকরণ |
 | verify (email, code, account) | ভেরিফাই করুন | যাচাই |
 | check, look over (a person does it) | যাচাই করুন (পাসপোর্ট যাচাই করুন) | ভেরিফাই |

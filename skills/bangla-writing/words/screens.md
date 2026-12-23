@@ -14,6 +14,7 @@
 | undo; restore something archived | ফিরিয়ে আনুন | আনডু, পুনরুদ্ধার, আবার চালু করুন |
 | choose, select | সিলেক্ট করুন | বেছে নিন, বাছুন, নির্বাচন করুন |
 | search | সার্চ করুন, সার্চ হচ্ছে… | খুঁজুন, অনুসন্ধান |
+| clear (a search, a filter, dates) | ক্লিয়ার করুন | মুছুন, ডিলিট করুন |
 | print | প্রিন্ট করুন, প্রিন্ট হয়েছে। | ছাপুন, ছাপা, মুদ্রণ |
 | preview | প্রিভিউ | নমুনা, প্রাকদর্শন |
 | mark as, flag | মার্ক করুন (জমা হয়েছে মার্ক করুন) | চিহ্নিত করুন |
@@ -24,6 +25,7 @@
 | Close (a plain button) | বন্ধ করুন | ক্লোজ করুন |
 | Done (after finishing) | ঠিক আছে | সম্পন্ন, হয়েছে |
 | Back / Next (steps) | আগের ধাপ / পরের ধাপ | পেছনে, পূর্ববর্তী, পরবর্তী |
+| Back (to a list, or out of a page) | ফিরে যান | আগের ধাপ |
 | confirm (a choice, a password) | নিশ্চিত করুন | কনফার্ম |
 
 ## Asking and approving
@@ -33,6 +35,7 @@
 | request | রিকোয়েস্ট (রিকোয়েস্ট পাঠান) | অনুরোধ, রিকুয়েস্ট; আবেদন is a formal application, such as for a visa |
 | approve / reject | অ্যাপ্রুভ করুন / রিজেক্ট করুন | অনুমোদন, প্রত্যাখ্যান, নাকচ |
 | waiting for approval / approved | অ্যাপ্রুভ বাকি / অ্যাপ্রুভ হয়েছে | অপেক্ষমাণ, অনুমোদনের অপেক্ষায় |
+| waiting for a decision | সিদ্ধান্ত বাকি | সিদ্ধান্তের অপেক্ষায় |
 | acknowledge / acknowledged by | দেখেছি / দেখেছেন :name | মেনে নিন, স্বীকার করুন |
 
 ## Things on the screen

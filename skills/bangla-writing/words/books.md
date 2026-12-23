@@ -12,6 +12,7 @@
 | adjustment | অ্যাডজাস্টমেন্ট | সমন্বয়, অন্যান্য হিসাব |
 | opening entry (old figures entered at the start) | ওপেনিং এন্ট্রি | ওপেনিং alone, শুরুর হিসাব |
 | go-live date (of the software) | সফটওয়্যার চালুর তারিখ | গো-লাইভ, চালুর তারিখ alone |
+| going live (getting the software ready) | সফটওয়্যার চালুর প্রস্তুতি | চালুর প্রস্তুতি alone |
 | invoice (you send it) | ইনভয়েস | চালান, বিল; a bill you receive is বিল, and a bank or delivery challan is চালান |
 | statement, statement of account | স্টেটমেন্ট | বিবরণী, হিসাব বিবরণী |
 | amend a bill / amendment | বিল সংশোধন করুন / সংশোধনী | অ্যামেন্ড, অ্যামেন্ডমেন্ট, বিলের বদল |
