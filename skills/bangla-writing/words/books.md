@@ -20,6 +20,10 @@
 | invoice (you send it) | ইনভয়েস | চালান, বিল; a bill you receive is বিল, and a bank or delivery challan is চালান |
 | statement, statement of account | স্টেটমেন্ট | বিবরণী, হিসাব বিবরণী |
 | amend a bill / amendment | বিল সংশোধন করুন / সংশোধনী | অ্যামেন্ড, অ্যামেন্ডমেন্ট, বিলের বদল |
+| not billed yet (the vendor sent no bill) | বিল আসেনি | বিল বাকি, which reads as a bill you have not paid |
+| billed over / accept an extra bill | বেশি বিল হয়েছে / বাড়তি বিল মেনে নিন | অতিরিক্ত বিল |
+| overhead (costs of no trip) | এজেন্সির নিজের খরচ | ওভারহেড, সাধারণ খরচ |
+| own costs / shared costs | নিজের খরচ / যৌথ খরচ | প্রত্যক্ষ খরচ |
 | recognise revenue | আয় হিসাবে তুলুন, আয় হিসাবে উঠেছে | আয় স্বীকৃতি, রাজস্ব |
 | deferred income | অনর্জিত আয় | অগ্রিম আয় |
 | settle, final and closed | হিসাব ক্লোজ করুন, হিসাব ক্লোজ | হিসাব সম্পন্ন, হিসাব চূড়ান্ত |
