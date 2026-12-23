@@ -12,6 +12,8 @@
 | remove from a list, leave out | বাদ দিন | সরান, সরিয়ে দিন |
 | move to another place | ট্রান্সফার করুন | সরান, স্থানান্তর |
 | undo; restore something archived | ফিরিয়ে আনুন | আনডু, পুনরুদ্ধার, আবার চালু করুন |
+| merge (two into one) | এক করুন | একীভূত করুন, মার্জ |
+| tag (a payment to a booking) / tagged | ট্যাগ করুন / ট্যাগ করা | চিহ্নিত করা |
 | choose, select | সিলেক্ট করুন | বেছে নিন, বাছুন, নির্বাচন করুন |
 | search | সার্চ করুন, সার্চ হচ্ছে… | খুঁজুন, অনুসন্ধান |
 | clear (a search, a filter, dates) | ক্লিয়ার করুন | মুছুন, ডিলিট করুন |
@@ -25,6 +27,7 @@
 | Close (a plain button) | বন্ধ করুন | ক্লোজ করুন |
 | Done (after finishing) | ঠিক আছে | সম্পন্ন, হয়েছে |
 | Back / Next (steps) | আগের ধাপ / পরের ধাপ | পেছনে, পূর্ববর্তী, পরবর্তী |
+| Review (the last step, before saving) | যাচাই | পর্যালোচনা, রিভিউ |
 | Back (to a list, or out of a page) | ফিরে যান | আগের ধাপ |
 | confirm (a choice, a password) | নিশ্চিত করুন | কনফার্ম |
 

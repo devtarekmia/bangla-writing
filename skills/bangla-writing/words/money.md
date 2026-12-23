@@ -7,6 +7,7 @@
 | still owed by a client | বাকি (এখনও ৫,০০০ টাকা বাকি, বাকির লিস্ট) | বকেয়া, পাওনা |
 | you owe (a vendor) | আপনার দেনা | ভেন্ডরের পাওনা, বাকি |
 | commission owed to a referrer | কমিশন দিতে হবে | কমিশন পাওনা, কমিশন বাকি |
+| default commission per person | প্রতি যাত্রীর ডিফল্ট কমিশন | যাত্রীপ্রতি নির্ধারিত কমিশন |
 | paid (a figure) | পরিশোধ, in the row মোট, পরিশোধ, বাকি | পরিশোধিত, পেমেন্ট, জমা |
 | paid ahead, advance | অগ্রিম জমা | আগাম জমা, অ্যাডভান্স |
 | credit limit | ক্রেডিট লিমিট | বাকির সীমা |
@@ -17,6 +18,7 @@
 | --- | --- | --- |
 | payment | পেমেন্ট (পেমেন্ট নিন) | পরিশোধ as the noun, অর্থপ্রদান |
 | payment method | পেমেন্টের মাধ্যম | পেমেন্ট মেথড, পেমেন্টের ধরন, পরিশোধের মাধ্যম |
+| payments received | যে পেমেন্ট এসেছে | প্রাপ্ত অর্থ, যে টাকা পাওয়া গেছে |
 | collections (the work of taking in money) | আদায় | সংগ্রহ, কালেকশন |
 | refund to a client | টাকা ফেরত (টাকা ফেরত দিন) | রিফান্ড, ফেরত alone |
 | amount (label, column) | টাকা | অঙ্ক, পরিমাণ, টাকার পরিমাণ |
@@ -27,6 +29,8 @@
 | price | মূল্য | দাম |
 | unit price | দর | একক মূল্য, একক দাম, প্রতিটির দাম |
 | charge | চার্জ | দাবি, ধার্য |
+| net charge / net credit | নিট চার্জ / নিট ক্রেডিট | মোট চার্জ, which reads as the whole charge |
+| cancellation fee | বাতিলের ফি | বাতিল ফি, ক্যানসেলেশন ফি |
 | per lot (one price for a room, a vehicle or several people) | লট ধরে | লট হিসেবে |
 | subtotal | সাবটোটাল | উপমোট |
 | sale / sell / sold | সেল (নতুন সেল) / সেল করুন / সেল হয়েছে | বিক্রি, বিক্রয় |

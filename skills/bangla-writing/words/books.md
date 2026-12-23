@@ -9,6 +9,7 @@
 | chart of accounts | অ্যাকাউন্টের লিস্ট | হিসাব তালিকা |
 | trial balance | রেওয়ামিল (ট্রায়াল ব্যালেন্স) as a title, রেওয়ামিল in text | |
 | post / posted | পোস্ট করুন / পোস্ট হয়েছে | হিসাবে তোলা |
+| postings (the entries themselves) | পোস্ট হওয়া এন্ট্রি | পোস্টিং |
 | reversal | রিভার্স এন্ট্রি | বিপরীত এন্ট্রি, উল্টো এন্ট্রি |
 | adjustment | অ্যাডজাস্টমেন্ট | সমন্বয়, অন্যান্য হিসাব |
 | opening entry (old figures entered at the start) | ওপেনিং এন্ট্রি | ওপেনিং alone, শুরুর হিসাব |

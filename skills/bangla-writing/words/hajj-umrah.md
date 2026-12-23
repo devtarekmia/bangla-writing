@@ -19,6 +19,7 @@
 | planned (status) | প্ল্যানে আছে | পরিকল্পিত |
 | readiness (what is still missing before a trip) | প্রস্তুতি | |
 | capacity | মোট সিট | ধারণক্ষমতা |
+| over capacity | মোট সিটের বেশি | ধারণক্ষমতার বেশি, আসনের অতিরিক্ত |
 | departure date / return date | যাওয়ার তারিখ / আসার তারিখ | রওনার তারিখ, যাত্রার তারিখ, ফেরার তারিখ, প্রত্যাবর্তন |
 | departed (status) | রওনা হয়েছে | চলে গেছে |
 | profit sheet of a trip | গ্রুপের হিসাব | কাফেলার হিসাব, লাভ-ক্ষতির শিট |
@@ -31,11 +32,18 @@
 | booking reference | বুকিং নম্বর | বুকিং রেফারেন্স |
 | confirm a booking / Confirmed | কনফার্ম করুন / কনফার্ম (বুকিং কনফার্ম হয়েছে।) | নিশ্চিত |
 | hold / on hold | হোল্ড করুন / হোল্ডে আছে | অস্থায়ী, সাময়িক |
+| expired hold | মেয়াদ শেষ | মেয়াদ উত্তীর্ণ |
+| someone only enquiring | যিনি শুধু খোঁজ নিচ্ছেন | অনুসন্ধানকারী |
 | withdraw a hold | হোল্ড তুলে নিন / হোল্ড তুলে নেওয়া | প্রত্যাহার |
 | pause bookings | বুকিং বন্ধ রাখুন | বুকিং স্থগিত |
 | booking cutoff | বুকিংয়ের শেষ তারিখ | বুকিং কাটঅফ |
 | agreed price | বুকিং মূল্য | সম্মত মূল্য |
+| contracted total | মোট বুকিং মূল্য | চুক্তিবদ্ধ মোট |
+| included free (a price of zero) / included in the package | ফ্রি / প্যাকেজে আছে | অন্তর্ভুক্ত |
 | seat with no name yet | নাম ছাড়া সিট; as a mark on one seat, নাম বাকি | নামহীন আসন |
+| take the name off a seat | সিট থেকে নাম বাদ দিন | নামহীন করুন |
+| booking by count (seats now, names later) | সংখ্যা দিয়ে সিট বুকিং | দলীয় বুকিং |
+| move seats (to another booking) | সিট ট্রান্সফার করুন | আসন সরান |
 | extra (sold on top of a package) | অতিরিক্ত সার্ভিস | এক্সট্রা, বাড়তি সার্ভিস |
 | add a combo to a trip / take it off | কম্বো যোগ করুন / কম্বো বাদ দিন | তালিকাভুক্ত করুন |
 | air ticket | এয়ার টিকিট | বিমান টিকিট |
@@ -50,6 +58,7 @@
 | stay (nights in one city) | অবস্থান | থাকা, স্টে |
 | family room | ফ্যামিলি রুম; a passenger's own family is পরিবার | পারিবারিক রুম |
 | women's room | মহিলা রুম | নারীদের রুম |
+| rooming note (about a passenger) / room note (about one room) | রুমের নোট / এই রুমের নোট | রুমিং নোট |
 | catering sheet | খাবারের লিস্ট | ক্যাটারিং শিট |
 | meal exception (eats differently on some days) | আলাদা খাবার | খাবারের ব্যতিক্রম |
 
