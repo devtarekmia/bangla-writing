@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | still owed by a client | বাকি (এখনও ৫,০০০ টাকা বাকি, বাকির লিস্ট) | বকেয়া, পাওনা |
 | you owe (a vendor) | আপনার দেনা | ভেন্ডরের পাওনা, বাকি |
+| commission owed to a referrer | কমিশন দিতে হবে | কমিশন পাওনা, কমিশন বাকি |
 | paid (a figure) | পরিশোধ, in the row মোট, পরিশোধ, বাকি | পরিশোধিত, পেমেন্ট, জমা |
 | paid ahead, advance | অগ্রিম জমা | আগাম জমা, অ্যাডভান্স |
 | credit limit | ক্রেডিট লিমিট | বাকির সীমা |
@@ -26,6 +27,7 @@
 | price | মূল্য | দাম |
 | unit price | দর | একক মূল্য, একক দাম, প্রতিটির দাম |
 | charge | চার্জ | দাবি, ধার্য |
+| per lot (one price for a room, a vehicle or several people) | লট ধরে | লট হিসেবে |
 | subtotal | সাবটোটাল | উপমোট |
 | sale / sell / sold | সেল (নতুন সেল) / সেল করুন / সেল হয়েছে | বিক্রি, বিক্রয় |
 | bounced cheque | বাউন্স (চেক বাউন্স করেছে) | ডিজঅনার |

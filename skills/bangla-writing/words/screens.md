@@ -36,6 +36,7 @@
 | approve / reject | অ্যাপ্রুভ করুন / রিজেক্ট করুন | অনুমোদন, প্রত্যাখ্যান, নাকচ |
 | waiting for approval / approved | অ্যাপ্রুভ বাকি / অ্যাপ্রুভ হয়েছে | অপেক্ষমাণ, অনুমোদনের অপেক্ষায় |
 | waiting for a decision | সিদ্ধান্ত বাকি | সিদ্ধান্তের অপেক্ষায় |
+| on override (allowed past a rule) | বিশেষ অনুমতিতে | ওভাররাইড, নিয়মের বাইরে |
 | acknowledge / acknowledged by | দেখেছি / দেখেছেন :name | মেনে নিন, স্বীকার করুন |
 
 ## Things on the screen
@@ -51,6 +52,7 @@
 | status | স্ট্যাটাস | অবস্থা |
 | active / inactive | চালু / বন্ধ | সক্রিয় / নিষ্ক্রিয় |
 | ready / not ready | রেডি / রেডি নয় | প্রস্তুত, প্রস্তুত নয় |
+| done, complete (status of a piece of work) | কমপ্লিট | সম্পন্ন |
 | waiting (in a queue) | অপেক্ষায় আছে | অপেক্ষমাণ |
 | deactivate / reactivate (a user, a setting) | বন্ধ করুন / আবার চালু করুন | নিষ্ক্রিয় করুন |
 | type | ধরন (ডকুমেন্টের ধরন) | টাইপ |

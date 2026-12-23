@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | account (any you pick or open: bank, wallet, cost, ledger) | অ্যাকাউন্ট | হিসাব |
 | the books, the reckoning | হিসাব (হিসাবে উঠবে, হিসাব থেকে বাদ যাবে) | হিসাবের খাতা, খাতা, বই |
+| financials (a section of money figures) | টাকার হিসাব | আর্থিক তথ্য |
 | ledger | লেজার | খতিয়ান |
 | chart of accounts | অ্যাকাউন্টের লিস্ট | হিসাব তালিকা |
 | trial balance | রেওয়ামিল (ট্রায়াল ব্যালেন্স) as a title, রেওয়ামিল in text | |
@@ -19,6 +20,7 @@
 | recognise revenue | আয় হিসাবে তুলুন, আয় হিসাবে উঠেছে | আয় স্বীকৃতি, রাজস্ব |
 | deferred income | অনর্জিত আয় | অগ্রিম আয় |
 | settle, final and closed | হিসাব ক্লোজ করুন, হিসাব ক্লোজ | হিসাব সম্পন্ন, হিসাব চূড়ান্ত |
+| reopen after closing | আবার ওপেন করুন | আবার খুলুন, আবার চালু করুন |
 | profit / loss | প্রফিট / লস | লাভ / ক্ষতি, লোকসান |
 | gross profit / gross loss | গ্রস প্রফিট / গ্রস লস | মোট লাভ, গ্রস লাভ |
 
