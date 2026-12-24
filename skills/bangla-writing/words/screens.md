@@ -19,12 +19,15 @@
 | clear (a search, a filter, dates) | ক্লিয়ার করুন | মুছুন, ডিলিট করুন |
 | print | প্রিন্ট করুন, প্রিন্ট হয়েছে। | ছাপুন, ছাপা, মুদ্রণ |
 | preview | প্রিভিউ | নমুনা, প্রাকদর্শন |
+| preview as PDF | PDF প্রিভিউ দেখুন | PDF হিসেবে প্রাকদর্শন |
 | mark as, flag | মার্ক করুন (জমা হয়েছে মার্ক করুন, পার্থক্য মার্ক করুন) | চিহ্নিত করুন |
 | press a button | “সেভ করুন” বাটনে ক্লিক করুন | বোতাম, চাপুন |
 | Cancel (closes a form, changes nothing) | ক্যানসেল | বাতিল |
 | Cancel (in a question about cancelling or deleting) | থাক | ক্যানসেল, বাতিল |
 | cancel or void a real thing | বাতিল করুন | ক্যানসেল |
 | Close (a plain button) | বন্ধ করুন | ক্লোজ করুন |
+| keep editing (do not leave the form) | এডিট চালিয়ে যান | সম্পাদনা চালিয়ে যান |
+| collapse / expand (a section) | গুটিয়ে রাখুন / খুলুন | সঙ্কুচিত করুন, প্রসারিত করুন |
 | Done (after finishing) | ঠিক আছে | সম্পন্ন, হয়েছে |
 | Back / Next (steps) | আগের ধাপ / পরের ধাপ | পেছনে, পূর্ববর্তী, পরবর্তী |
 | Review (the last step, before saving) | যাচাই | পর্যালোচনা, রিভিউ |

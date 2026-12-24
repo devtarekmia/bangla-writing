@@ -63,6 +63,10 @@
 | rooming note (about a passenger) / room note (about one room) | রুমের নোট / এই রুমের নোট | রুমিং নোট |
 | catering sheet | খাবারের লিস্ট | ক্যাটারিং শিট |
 | meal exception (eats differently on some days) | আলাদা খাবার | খাবারের ব্যতিক্রম |
+| full board, all meals | তিন বেলার খাবার | পূর্ণ খাবার, ফুল বোর্ড |
+| people who don't take every meal (a heading) | যাঁরা সব দিন তিন বেলা খাবেন না | খাবার বন্ধ, আংশিক খাবার |
+| day of arrival at / departure from a hotel | চেক-ইনের দিন / চেক-আউটের দিন | আসার দিন, যাওয়ার দিন, which mean the trip's own dates |
+| airport transfer | এয়ারপোর্ট যাতায়াত | বিমানবন্দর স্থানান্তর |
 
 Also said as they are: প্যাকেজ, কম্বো, সার্ভিস, ফ্লাইট, ভিসা, টিকিট, পাসপোর্ট, হোটেল, রুম, বেড, রুম প্ল্যান, ক্যাটারার,
 মাহরাম, খাবার, সকালের নাশতা, দুপুরের খাবার, রাতের খাবার.
